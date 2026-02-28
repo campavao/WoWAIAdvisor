@@ -1,0 +1,8 @@
+## Interface: 20505
+## Title: WoW AI Advisor
+## Notes: Exports character data for AI-powered advice via Claude Code
+## Author: WoWAIAdvisor
+## Version: 1.0.0
+## SavedVariables: WoWAIAdvisorDB
+Core.lua
+Context.lua

@@ -110,6 +110,19 @@ When comparing items, recommending gear upgrades, or whenever you need exact sta
 
 Always prefer being accurate over being fast. If you're comparing items or recommending specific upgrades, take the extra step to verify on Wowhead.
 
+## Set Bonuses and Gear Context
+
+When comparing gear or recommending upgrades, **always check if the equipped item is part of an active set bonus**. Swapping one piece can break a set bonus that's worth more than the raw stat upgrade.
+
+**How to handle set bonus checks:**
+1. Look at the character's equipped gear for items that share a set name (e.g., "Field Marshal's Dreadweave" or "Oblivion Raiment")
+2. Look up the set on Wowhead to find the bonus tiers (2pc, 4pc, 6pc, etc.)
+3. Count how many pieces are currently equipped
+4. Calculate whether losing a set bonus tier (e.g., dropping from 6pc to 5pc) outweighs the stats gained from the new item
+5. If the set bonus loss is significant, recommend the player hold the upgrade in their bags until they can replace two pieces at once to skip a bonus tier cleanly
+
+**Common pitfall:** Pawn and similar stat-weight addons cannot account for set bonuses. Always warn the user when Pawn recommends breaking an active set bonus — it may be wrong.
+
 ## Guidelines
 
 - Always reference TBC-era content (patch 2.5.x), not retail WoW

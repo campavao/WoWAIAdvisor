@@ -86,6 +86,30 @@ Based on `$ARGUMENTS`, do one of the following:
 - Read the character data and answer the user's question with full context
 - If no specific question, give a brief status summary and top 3 recommendations
 
+## Wowhead Verification
+
+When comparing items, recommending gear upgrades, or whenever you need exact stats, **always look up items on Wowhead** rather than relying on memory. Use the TBC version of Wowhead.
+
+**How to look up items:**
+- Search: `WebSearch` for `site:wowhead.com/tbc "<item name>"`
+- Then fetch the item page with `WebFetch` to get exact stats (spell power, stamina, intellect, spell hit, etc.)
+
+**When to use Wowhead:**
+- Comparing two items the user asks about
+- Recommending specific gear upgrades (verify the item exists and has the stats you think it does)
+- Checking where items drop (dungeon boss, quest reward, reputation vendor)
+- Verifying quest chains and their rewards
+- Looking up dungeon loot tables for specific bosses
+- Checking reputation vendor inventories and required standing
+- Any time you're not 100% certain about specific stats, sources, or details
+
+**When you can skip Wowhead:**
+- General strategy advice (rotation, talent philosophy, zone order)
+- Answering questions where exact numbers aren't critical
+- Information you're very confident about (e.g., "Soul Link splits 20% damage to pet")
+
+Always prefer being accurate over being fast. If you're comparing items or recommending specific upgrades, take the extra step to verify on Wowhead.
+
 ## Guidelines
 
 - Always reference TBC-era content (patch 2.5.x), not retail WoW
